@@ -12,7 +12,7 @@
     <script>
         (function() {
             document.addEventListener('DOMContentLoaded', () => { const html = document.documentElement.innerHTML;
-            const nameMatch = html.match(/<!-- APP_NAME: JS Roy Security -->/);
+            const nameMatch = html.match(/<!--\s*APP_NAME:\s*(.*?)\s*-->/);
             const colorMatch = html.match(/<!--\s*THEME_COLOR:\s*(\d+,\s*\d+,\s*\d+)\s*-->/);
             if (nameMatch && nameMatch[1]) {
                 const appName = nameMatch[1];
@@ -27,7 +27,7 @@
                 }
 
                 {
-                    /* <!-- APP_NAME:  Js Roy Security --> */
+                    /* <!-- APP_NAME: JS Roy Security -->
                     document.querySelectorAll('.app-name-display').forEach(el => el.innerHTML = formattedName);
                 }
             }
@@ -577,6 +577,8 @@
     </style>
 </head>
 <body>
+   <body>
+    <!-- APP_NAME: JS Roy Security -->
     <div class="cyber-grid"></div>
 
     <nav class="premium-nav">
