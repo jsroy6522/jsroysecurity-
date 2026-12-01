@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Advanced HTML Shield | Premium Edition</title>
+    <title>HTML Security | Premium Edition</title>
     
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
     <script>
@@ -24,7 +24,7 @@
                 }
 
                 {
-                    /* <!-- APP_NAME: AURA FFX --> */
+                    /* <!-- APP_NAME: Js Roy HTML --> */
                     document.querySelectorAll('.app-name-display').forEach(el => el.innerHTML = formattedName);
                 }
             }
@@ -44,20 +44,20 @@
                         el.classList.add('has-image');
                     });
                 }
-                /* <!-- THEME_COLOR: 255, 0, 51 --> */
+                /* <!-- THEME_COLOR: 0, 102, 255 --> */
             }
         }); })();
     </script>
     <style>
         :root {
             --bg-base: #030407;
-            --theme-rgb: 255, 0, 51;
+            --theme-rgb: 0, 102, 255;
             --glass-bg: rgba(15, 16, 28, 0.6);
             --glass-border: rgba(var(--theme-rgb), 0.2);
             --accent-cyan: rgb(var(--theme-rgb));
             --accent-purple: rgba(var(--theme-rgb), 0.8);
             --accent-pink: rgba(var(--theme-rgb), 0.6);
-            /* <!-- LOGO_URL: https://i.postimg.cc/QxPfbHwg/photo-2026-08-04-21-28-30.jpg --> */
+            /* <!-- LOGO_URL: https://uploads.onecompiler.io/457wfhmcn/ai-1793983204907/6309729840763964249.jpg --> */
             --accent-green: rgb(var(--theme-rgb));
             --text-main: #e8e8f0;
             --text-dim: #8888aa;
@@ -196,10 +196,16 @@
 
         .pulse-dot {
             width: 10px; height: 10px;
-            background: rgb(var(--theme-rgb));
+            background: #00e676;
             border-radius: 50%;
-            box-shadow: 0 0 10px rgb(var(--theme-rgb));
-            animation: pulse-dot-anim 2s infinite;
+            box-shadow: 0 0 10px #00e676;
+            animation: pulse-status-green 2s infinite;
+        }
+
+        @keyframes pulse-status-green {
+            0% { box-shadow: 0 0 0 0 rgba(0, 230, 118, 0.8); }
+            70% { box-shadow: 0 0 0 12px rgba(0, 230, 118, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(0, 230, 118, 0); }
         }
 
         @keyframes pulse-dot-anim {
@@ -242,6 +248,7 @@
 @keyframes moveGrid { 0% { background-position: 0 0; } 100% { background-position: 0 40px; } }
 
         .container { width: 100%; max-width: 900px; padding: 2rem; position: relative; z-index: 1; }
+        .developer-credit { position: static; width: 100%; padding: 0.75rem 1rem 1rem; text-align: center; color: var(--text-dim); font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; letter-spacing: 1px; }
 
         header { text-align: center; margin-bottom: 3rem; margin-top: -2rem; animation: fadeDown 1s cubic-bezier(0.16, 1, 0.3, 1); }
         header h1 { font-size: 4.5rem; font-weight: 900; letter-spacing: -2px; line-height: 1.1; margin-bottom: 0.5rem; text-transform: uppercase; }
@@ -581,14 +588,14 @@
             <h1 class="app-name-display"></h1>
         </div>
         <div class="nav-status">
-            <span class="pulse-dot"></span> <span style="color: #fff; letter-spacing: 1px;">System Online</span>
+            <span class="pulse-dot"></span> <span style="color: #fff; letter-spacing: 1px;">SYSTEM ONLINE</span>
         </div>
     </nav>
 
     <div class="container">
         <div class="hero-title">
-            <h2>Source Code Protection</h2>
-            <p>Military-Grade Security & Encryption</p>
+            <h2>Source Code Security</h2>
+            <p>Advanced Protection &amp; Encryption</p>
         </div>
 
         <main class="glass-panel" id="mainPanel">
@@ -599,37 +606,37 @@
                 <div class="dropzone" id="dropzone">
                     <input type="file" id="fileInput" accept=".html,.htm" hidden>
                     <div class="icon">📁</div>
-                    <h3>Drag & Drop HTML File</h3>
-                    <p>or click to browse from your device</p>
+                    <h3>Drop your HTML file here</h3>
+                    <p>Or click to choose a file from your device</p>
                     <div class="selected-file" id="selectedFileText"></div>
                 </div>
                 
                 <button class="switch-mode-btn" id="switchToPasteBtn">
-                    <span>TEXT CODE</span>
+                    <span>Paste Code</span>
                     <span class="arrow">▼</span>
                 </button>
                 <div class="btn-container">
-                    <button class="glow-btn" id="secureBtnFile">SECURE</button>
+                    <button class="glow-btn" id="secureBtnFile">Secure Now</button>
                 </div>
             </div>
 
             <div id="manualPasteMode" class="input-mode hidden">
                 <button class="switch-mode-btn arrow-up" id="switchToFileBtn" style="padding-top: 0; margin-bottom: 1rem;">
                     <span class="arrow">▲</span>
-                    <span>UPLOAD FILE</span>
+                    <span>Upload a File</span>
                 </button>
                 
                 <div class="textarea-wrapper">
                     <textarea id="htmlInput" spellcheck="false" placeholder="<!-- Paste your HTML code here... -->"></textarea>
                 </div>
                 <div class="btn-container">
-                    <button class="glow-btn" id="secureBtnPaste">SECURE</button>
+                    <button class="glow-btn" id="secureBtnPaste">Secure Now</button>
                 </div>
             </div>
 
             <div id="outputSection" class="input-mode hidden">
-                <h2 class="text-gradient" style="font-size: 2.5rem; margin-bottom: 1rem;">Payload Secured!</h2>
-                <p style="color: var(--text-dim); margin-bottom: 2rem; font-size: 1.1rem;">Your code has been heavily obfuscated and protected against reverse engineering.</p>
+                <h2 class="text-gradient" style="font-size: 2.5rem; margin-bottom: 1rem;">Your Code Is Secured!</h2>
+                <p style="color: var(--text-dim); margin-bottom: 2rem; font-size: 1.1rem;">Your code has been obfuscated to help protect it from unauthorized analysis.</p>
 
                 <button id="downloadBtn" class="premium-download-btn">
                     <span class="icon">⬇</span> DOWNLOAD
@@ -637,6 +644,7 @@
 
             </div>
         </main>
+        <footer class="developer-credit"><a href="https://t.me/Js_Roy_Leader" target="_blank" rel="noopener noreferrer" title="Open Js Roy's Telegram profile" style="display: inline-block; padding: 0.55rem 1.2rem; border: 1px solid rgba(186, 104, 200, 0.7); border-radius: 999px; background: rgba(186, 104, 200, 0.14); color: #e1bee7; text-decoration: none; box-shadow: 0 0 18px rgba(186, 104, 200, 0.25);">✈ Telegram: Js Roy</a></footer>
     </div>
 
     <div class="custom-modal-overlay" id="errorModal">
@@ -645,11 +653,11 @@
                 <div class="modal-icon-pulse"></div>
                 <div class="modal-icon">🛑</div>
             </div>
-            <h3>SYSTEM ALERT</h3>
+            <h3>System Alert</h3>
             <div class="modal-divider"></div>
-            <p id="errorModalText">This code is already protected at the maximum level.</p>
+            <p id="errorModalText">This code is already protected at the highest level.</p>
             <button id="newHtmlBtn" class="premium-danger-btn">
-                <span class="btn-icon">↻</span> NEW HTML
+                <span class="btn-icon">↻</span> New HTML
             </button>
         </div>
     </div>
@@ -670,8 +678,8 @@
         <div class="settings-modal">
             <button class="settings-close" id="closeSettings">×</button>
             <div class="settings-header">
-                <h2>SYSTEM SETTINGS</h2>
-                <p>SECURITY PROTOCOL</p>
+                <h2>System Settings</h2>
+                <p>Security Protocol</p>
             </div>
             
             <div class="sec-card" data-level="standard">
@@ -679,7 +687,7 @@
                     <h3>Standard Mode</h3>
                     <div class="sec-card-radio"></div>
                 </div>
-                <div class="sec-card-desc">Blazing fast execution with standard Base64 obfuscation. Recommended for most users and fast loading on mobile.</div>
+                <div class="sec-card-desc">Fast code protection using standard Base64 encoding. Ideal for most users and quick loading on mobile devices.</div>
             </div>
             
             <div class="sec-card active" data-level="high">
@@ -687,7 +695,7 @@
                     <h3>High Security</h3>
                     <div class="sec-card-radio"></div>
                 </div>
-                <div class="sec-card-desc">Military-grade protection. Activates Control Flow Flattening & Dead Code Injection. Perfect for absolute security, but slower.</div>
+                <div class="sec-card-desc">Enhanced protection with additional code security techniques. Best for maximum protection, but may be a little slower.</div>
             </div>
         </div>
     </div>
